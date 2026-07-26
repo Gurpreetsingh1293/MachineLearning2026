@@ -29,3 +29,6 @@ MachineLearning2026/
 ## Lab 1
 Lab 1 focuses on development environment setup, dataset loading, data
 inspection, and initial exploratory data analysis.
+
+## Lab 2 
+Analytical base table is created and different plots are made
