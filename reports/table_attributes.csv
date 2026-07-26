@@ -1,0 +1,10 @@
+customers,geolocation,order_items,payments,reviews,orders,products,sellers,category_translation
+customer_id,geolocation_zip_code_prefix,order_id,order_id,review_id,order_id,product_id,seller_id,product_category_name
+customer_unique_id,geolocation_lat,order_item_id,payment_sequential,order_id,customer_id,product_category_name,seller_zip_code_prefix,product_category_name_english
+customer_zip_code_prefix,geolocation_lng,product_id,payment_type,review_score,order_status,product_name_lenght,seller_city,
+customer_city,geolocation_city,seller_id,payment_installments,review_comment_title,order_purchase_timestamp,product_description_lenght,seller_state,
+customer_state,geolocation_state,shipping_limit_date,payment_value,review_comment_message,order_approved_at,product_photos_qty,,
+,,price,,review_creation_date,order_delivered_carrier_date,product_weight_g,,
+,,freight_value,,review_answer_timestamp,order_delivered_customer_date,product_length_cm,,
+,,,,,order_estimated_delivery_date,product_height_cm,,
+,,,,,,product_width_cm,,
