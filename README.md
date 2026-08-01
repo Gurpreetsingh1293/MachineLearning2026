@@ -32,3 +32,7 @@ inspection, and initial exploratory data analysis.
 
 ## Lab 2 
 Analytical base table is created and different plots are made
+
+## Lab 3
+
+Performing EDA - exploratory data analytics 
